@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 5s python main.py --wiki LIGAL --max-pages 1)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
