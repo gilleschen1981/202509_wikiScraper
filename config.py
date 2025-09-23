@@ -9,6 +9,11 @@ from typing import Dict, List
 WIKI_ENTRIES: Dict[str, str] = {
     'LIGAL': 'https://wiki.dentsplysirona.com/display/LIGAL/Architecture+Lightning+Home',
     'KNOW': 'https://wiki.dentsplysirona.com/display/KNOW/Knowledge+Home',
+    'DSCWA': 'https://wiki.dentsplysirona.com/display/DSCWA/Intent+Based+System+Homepage',
+    'DSCDCMS': 'https://wiki.dentsplysirona.com/display/DSCDCMS/DS+Core+DCM+Storage+Home',
+    'LIGPEN': 'https://wiki.dentsplysirona.com/display/LIGPEN/Order+and+Payment',
+    'LIG':'https://wiki.dentsplysirona.com/display/LIG/DS+Core+Foundation+-+Home',
+    'TPOOK': 'https://wiki.dentsplysirona.com/display/TPOOK/Own+Our+Knowledge+Home',
 }
 
 # Base URL for the wiki site
